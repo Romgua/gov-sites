@@ -11,6 +11,15 @@
    "verified": false
   },
   {
+   "domain": "a-just-ca.beta.gouv.fr",
+   "url": "https://a-just-ca.beta.gouv.fr/",
+   "title": "A-Just",
+   "description": "",
+   "category": "numerique",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "a-just.beta.gouv.fr",
    "url": "https://a-just.beta.gouv.fr/",
    "title": "A-Just",
@@ -43,6 +52,15 @@
    "title": "Accueil - L'Académie du Renseignement",
    "description": "",
    "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "acceslibre.beta.gouv.fr",
+   "url": "https://acceslibre.beta.gouv.fr/",
+   "title": "Acceslibre, la plateforme collaborative de l'accessibilité",
+   "description": "Inventaire de l'accessibilité des Établissements Recevant du Public (ERP) en France",
+   "category": "numerique",
    "group": "gouv",
    "verified": true
   },
@@ -128,11 +146,11 @@
    "verified": true
   },
   {
-   "domain": "admin-domifa.fabrique.social.gouv.fr",
-   "url": "https://admin-domifa.fabrique.social.gouv.fr/",
-   "title": "Admin Domifa : portail de pilotage de DomiFa",
-   "description": "DomiFa est un outil numérique gratuit permettant aux organismes domiciliataires de simplifier la gestion de la domiciliation des personnes sans domicile stable.",
-   "category": "sante",
+   "domain": "admin-pr4.educonnect.phm.education.gouv.fr",
+   "url": "https://admin-pr4.educonnect.phm.education.gouv.fr/ds/",
+   "title": "Choix du fournisseur d'identité - ÉduConnect",
+   "description": "",
+   "category": "education",
    "group": "gouv",
    "verified": true
   },
@@ -150,6 +168,15 @@
    "url": "https://admin-vao.social.gouv.fr/",
    "title": "VAO Instructeurs - Vacances Adaptées Organisées",
    "description": "",
+   "category": "sante",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "admin.domifa.social.gouv.fr",
+   "url": "https://admin.domifa.social.gouv.fr/",
+   "title": "Admin Domifa : portail de pilotage de DomiFa",
+   "description": "DomiFa est un outil numérique gratuit permettant aux organismes domiciliataires de simplifier la gestion de la domiciliation des personnes sans domicile stable.",
    "category": "sante",
    "group": "gouv",
    "verified": true
@@ -398,60 +425,6 @@
    "verified": true
   },
   {
-   "domain": "ain.gouv.fr",
-   "url": "https://www.ain.gouv.fr/",
-   "title": "Préfecture : Ain",
-   "description": "",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": false
-  },
-  {
-   "domain": "aisne.gouv.fr",
-   "url": "https://www.aisne.gouv.fr/",
-   "title": "Accueil - Les services de l'État dans L'Aisne",
-   "description": "Portail de l'Etat dans l'Aisne Les services de l'État dans L'Aisne",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "alerte-enlevement.gouv.fr",
-   "url": "https://www.alerte-enlevement.gouv.fr/",
-   "title": "alerte-enlevement.gouv.fr",
-   "description": "",
-   "category": "autres",
-   "group": "gouv",
-   "verified": false
-  },
-  {
-   "domain": "allier.gouv.fr",
-   "url": "https://www.allier.gouv.fr/",
-   "title": "Accueil - Les services de l'État dans l'Allier",
-   "description": "Portail de l'Etat en Les services de l'État dans l'Allier",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "allo119.gouv.fr",
-   "url": "https://www.allo119.gouv.fr/",
-   "title": "119",
-   "description": "Description du site 119",
-   "category": "autres",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "alpes-de-haute-provence.gouv.fr",
-   "url": "https://www.alpes-de-haute-provence.gouv.fr/",
-   "title": "Les services de l'Etat | Les services de l'Etat dans les Alpes-de-Haute-Provence",
-   "description": "",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "alpes-maritimes.gouv.fr",
    "url": "https://www.alpes-maritimes.gouv.fr/",
    "title": "Accueil - Les services de l'État dans les Alpes-Maritimes",
@@ -635,7 +608,7 @@
    "domain": "aplus.beta.gouv.fr",
    "url": "https://aplus.beta.gouv.fr/",
    "title": "La messagerie des professionnels des services publics | Administration+",
-   "description": "Administration+ est la messagerie qui met en relation les professionnels des services publics pour résoudre les blocages administratifs urgents et/ou complexes des citoyens.",
+   "description": "Administration+ est la messagerie sécurisée qui met en relation les professionnels des services publics pour résoudre les blocages administratifs urgents et/ou complexes des citoyens.",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -749,15 +722,6 @@
    "verified": true
   },
   {
-   "domain": "archives-statistiques-depp.education.gouv.fr",
-   "url": "https://archives-statistiques-depp.education.gouv.fr/",
-   "title": "Accueil portail - Portail des publications de la DEPP",
-   "description": "",
-   "category": "education",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "archives.data.code.gouv.fr",
    "url": "https://archives.data.code.gouv.fr/",
    "title": "Ecosyste.ms: Archives",
@@ -783,15 +747,6 @@
    "category": "defense",
    "group": "gouv",
    "verified": true
-  },
-  {
-   "domain": "ardeche.gouv.fr",
-   "url": "https://www.ardeche.gouv.fr/",
-   "title": "Préfecture : Ardeche",
-   "description": "",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": false
   },
   {
    "domain": "ardennes.gouv.fr",
@@ -952,24 +907,6 @@
    "title": "Changement d'adresse",
    "description": "",
    "category": "logement",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "aube.gouv.fr",
-   "url": "https://www.aube.gouv.fr/",
-   "title": "Accueil - Les services de l'État dans l'Aube",
-   "description": "Portail de l'Etat dans l'Aube Les services de l'État dans l'Aube",
-   "category": "territoires",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "aude.gouv.fr",
-   "url": "https://www.aude.gouv.fr/",
-   "title": "Accueil - Les services de l’État dans l'Aude",
-   "description": "Portail de l'Etat en Les services de l’État dans l'Aude",
-   "category": "territoires",
    "group": "gouv",
    "verified": true
   },
@@ -1145,6 +1082,15 @@
    "verified": true
   },
   {
+   "domain": "bas-rhin.gouv.fr",
+   "url": "https://www.bas-rhin.gouv.fr/",
+   "title": "Accueil - Les services de l'État dans le Bas-Rhin",
+   "description": "Portail de l’État dans le Bas-Rhin Les services de l'État dans le Bas-Rhin",
+   "category": "territoires",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "base-donnees-publique.medicaments.gouv.fr",
    "url": "https://base-donnees-publique.medicaments.gouv.fr/",
    "title": "Base de Données Publique des Médicaments",
@@ -1208,6 +1154,15 @@
    "verified": true
   },
   {
+   "domain": "bercy1.applis.finances.gouv.fr",
+   "url": "https://bercy1.applis.finances.gouv.fr/sites/clubdeparis/accueil.html",
+   "title": "Accueil - clubdeparis",
+   "description": "",
+   "category": "finances",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "bercydoc.finances.gouv.fr",
    "url": "https://bercydoc.finances.gouv.fr/index.php/apps/user_saml/saml/selectUserBackEnd",
    "title": "BercyDoc",
@@ -1258,15 +1213,6 @@
    "title": "Vérification que vous n'êtes pas un robot !",
    "description": "",
    "category": "culture",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "biodiversite.gouv.fr",
-   "url": "https://biodiversite.gouv.fr/",
-   "title": "Accueil - Biodiversité.gouv.fr",
-   "description": "Découvrir la biodiversité en France, comprendre les principaux enjeux de préservation des écosystèmes, rencontrer ceux qui agissent pour la protection des espèces et des milieux et rejoindre la mobilisation générale.",
-   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -1406,6 +1352,15 @@
    "verified": true
   },
   {
+   "domain": "brexit.gouv.fr",
+   "url": "https://brexit.gouv.fr/sites/brexit/accueil.html",
+   "title": "Accueil - brexit",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "brio.education.gouv.fr",
    "url": "https://brio.education.gouv.fr/",
    "title": "Home page | BRIO",
@@ -1417,11 +1372,11 @@
   {
    "domain": "budget.gouv.fr",
    "url": "https://www.budget.gouv.fr/",
-   "title": "budget.gouv.fr",
-   "description": "",
+   "title": "Accueil | budget.gouv.fr",
+   "description": "budget.gouv.fr : La plateforme des finances publiques, du budget de l’État et de la performance publique. budget.gouv.fr est un site animé par la direction du Budget : actualités, chiffres-clés du budget et des administrations publiques, repères pédagogiques sur les finances publiques, circulaires…",
    "category": "finances",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "budgetplus.finances.gouv.fr",
@@ -1429,15 +1384,6 @@
    "title": "Budget +",
    "description": "",
    "category": "finances",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "cadas-nc.dsna.aviation-civile.gouv.fr",
-   "url": "https://cadas-nc.dsna.aviation-civile.gouv.fr/",
-   "title": "CADAS Homepage",
-   "description": "CADAS Homepage",
-   "category": "transports",
    "group": "gouv",
    "verified": true
   },
@@ -1471,8 +1417,8 @@
   {
    "domain": "calvados.gouv.fr",
    "url": "https://www.calvados.gouv.fr/",
-   "title": "Accueil - Les services de l'État dans le Calvados",
-   "description": "Portail de l'Etat dans le Calvados Les services de l'État dans le Calvados",
+   "title": "Les services de l'Etat dans le Calvados | Les services de l'État dans le Calvados",
+   "description": "",
    "category": "territoires",
    "group": "gouv",
    "verified": true
@@ -1501,6 +1447,15 @@
    "title": "Espace Conseiller Numérique",
    "description": "espace candidat",
    "category": "numerique",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "candidature-formation.insp.gouv.fr",
+   "url": "https://candidature-formation.insp.gouv.fr/registration/",
+   "title": "Portail d'inscription en ligne",
+   "description": "",
+   "category": "emploi",
    "group": "gouv",
    "verified": true
   },
@@ -1552,11 +1507,11 @@
   {
    "domain": "cantal.gouv.fr",
    "url": "https://www.cantal.gouv.fr/",
-   "title": "Préfecture : Cantal",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans le Cantal",
+   "description": "Portail de l'Etat en Les services de l'État dans le Cantal",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "carbure.beta.gouv.fr",
@@ -1582,6 +1537,15 @@
    "title": "Identification",
    "description": "",
    "category": "environnement",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "cartes.gouv.fr",
+   "url": "https://cartes.gouv.fr/explorer-les-cartes/",
+   "title": "cartes.gouv.fr | Explorer les cartes",
+   "description": "Explorer les cartes : Découvrez des cartes thématiques et de référence dont les fonds IGN sur l’ensemble du territoire français.",
+   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -1685,6 +1649,15 @@
    "verified": true
   },
   {
+   "domain": "centre-val-de-loire.gouv.fr",
+   "url": "https://www.centre-val-de-loire.gouv.fr/",
+   "title": "Les services de l'Etat dans la Région Centre-Val de Loire | Les services de l'État en région Centre-Val de Loire",
+   "description": "",
+   "category": "territoires",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "ceps.valid.sante.gouv.fr",
    "url": "https://ceps.valid.sante.gouv.fr/ceps/",
    "title": "CEPS",
@@ -1701,6 +1674,15 @@
    "category": "autres",
    "group": "gouv",
    "verified": false
+  },
+  {
+   "domain": "cerpair-questionnaires.defense.gouv.fr",
+   "url": "https://cerpair-questionnaires.defense.gouv.fr/",
+   "title": "CERP'Air - Questionnaires en ligne",
+   "description": "",
+   "category": "defense",
+   "group": "gouv",
+   "verified": true
   },
   {
    "domain": "cert.cyber.gouv.fr",
@@ -1795,8 +1777,8 @@
   {
    "domain": "cher.gouv.fr",
    "url": "https://www.cher.gouv.fr/",
-   "title": "Accueil - Les services de l'État dans le Cher",
-   "description": "Portail de l'Etat dans le Cher Les services de l'État dans le Cher",
+   "title": "Les services de l'Etat | Les services de l’État dans le Cher",
+   "description": "",
    "category": "territoires",
    "group": "gouv",
    "verified": true
@@ -1919,6 +1901,24 @@
    "verified": true
   },
   {
+   "domain": "cnaps.interieur.gouv.fr",
+   "url": "https://cnaps.interieur.gouv.fr/",
+   "title": "Accueil - Internet CNAPS",
+   "description": "Internet CNAPS Internet CNAPS",
+   "category": "justice",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "cnen.dgcl.interieur.gouv.fr",
+   "url": "https://www.cnen.dgcl.interieur.gouv.fr/",
+   "title": "Conseil National d'Evaluation des Normes - DGCL - Accueil",
+   "description": "Le ConseilNational d'Evaluation des Normes (CNEN) est une instance issue du Comité des Finances Locales (CFL), chargée d'émettre un avis sur l'impact financier des mesures réglementaires créant ou modifiant des normes à caractère obligatoire concernant les collectivités territoriales et leurs établ…",
+   "category": "justice",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "cnig.gouv.fr",
    "url": "https://cnig.gouv.fr/",
    "title": "Accueil | Conseil national de l’information géolocalisée",
@@ -2014,6 +2014,15 @@
    "title": "COMDALO",
    "description": "",
    "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "comite.guyane.pref.gouv.fr",
+   "url": "https://www.comite.guyane.pref.gouv.fr/",
+   "title": "COMITE 2025",
+   "description": "",
+   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -2135,15 +2144,6 @@
    "verified": true
   },
   {
-   "domain": "connexion-api-moa.douane.gouv.fr",
-   "url": "https://connexion-api-moa.douane.gouv.fr/",
-   "title": "Veuillez vous authentifier | Portail de la Direction Générale des Douanes et Droits Indirects",
-   "description": "",
-   "category": "finances",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "conseiller-numerique.gouv.fr",
    "url": "https://conseiller-numerique.gouv.fr/",
    "title": "Conseiller Numérique — Accompagnement et autonomie numérique",
@@ -2153,38 +2153,11 @@
    "verified": true
   },
   {
-   "domain": "console.object-01.data.gouv.fr",
-   "url": "https://console.object-01.data.gouv.fr/",
-   "title": "MinIO Console",
-   "description": "MinIO Console",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "console.object-02.data.gouv.fr",
-   "url": "https://console.object-02.data.gouv.fr/",
-   "title": "MinIO Console",
-   "description": "MinIO Console",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "console.object-03.data.gouv.fr",
-   "url": "https://console.object-03.data.gouv.fr/",
-   "title": "MinIO Console",
-   "description": "MinIO Console",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "console.object.data.gouv.fr",
-   "url": "https://console.object.data.gouv.fr/",
-   "title": "MinIO Console",
-   "description": "MinIO Console",
-   "category": "numerique",
+   "domain": "consulat.gouv.fr",
+   "url": "https://consulat.gouv.fr/",
+   "title": "Troov Ton Créneau - Solution De Prise De Rendez-vous",
+   "description": "Solution de prise de rendez-vous des consulats",
+   "category": "defense",
    "group": "gouv",
    "verified": true
   },
@@ -2405,6 +2378,15 @@
    "verified": true
   },
   {
+   "domain": "crl.justice.gouv.fr",
+   "url": "https://crl.justice.gouv.fr/igc/",
+   "title": "IGC du ministère de la Justice",
+   "description": "",
+   "category": "justice",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "csmm.developpement-durable.gouv.fr",
    "url": "https://www.csmm.developpement-durable.gouv.fr/",
    "title": "Accueil | Conseil superieur de la marine marchande",
@@ -2524,8 +2506,8 @@
   {
    "domain": "daj.lettres-infos.bercy.gouv.fr",
    "url": "https://daj.lettres-infos.bercy.gouv.fr/",
-   "title": "Gestion d'abonnement de la lettre de la DAJ : Direction des Affaires juridiques",
-   "description": "",
+   "title": "Inscription aux lettres d’information | Gestion d'abonnement de la lettre de la DAJ : Direction des Affaires juridiques",
+   "description": "Inscrivez-vous aux lettres d’information de Gestion d'abonnement de la lettre de la DAJ : Direction des Affaires juridiques. Sélectionnez vos abonnements et recevez les dernières actualités par e-mail.",
    "category": "justice",
    "group": "gouv",
    "verified": true
@@ -2553,15 +2535,6 @@
    "url": "https://dashlord.incubateur.anct.gouv.fr/",
    "title": "Dashlord Incubateur des territoires",
    "description": "Dashboard des applications",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "data.code.gouv.fr",
-   "url": "https://data.code.gouv.fr/",
-   "title": "Ecosyste.ms: Repos",
-   "description": "An open API service providing repository metadata for many open source software ecosystems.",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -2846,6 +2819,15 @@
    "verified": true
   },
   {
+   "domain": "derogationbio.inao.gouv.fr",
+   "url": "https://derogationbio.inao.gouv.fr/Fwamework/Users/Login.aspx",
+   "title": "DerogBio",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "desabonnement.syndicat.education.gouv.fr",
    "url": "https://desabonnement.syndicat.education.gouv.fr/ds/",
    "title": "Choix du fournisseur d'identité",
@@ -2968,6 +2950,24 @@
    "title": "Accueil | Portail de l’encadrement supérieur de l’État",
    "description": "",
    "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "digdash-piad.phm.education.gouv.fr",
+   "url": "https://digdash-piad.phm.education.gouv.fr/ds/",
+   "title": "Choix du fournisseur d'identité",
+   "description": "",
+   "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "dila.gouv.fr",
+   "url": "https://www.dila.gouv.fr/",
+   "title": "Direction de l'information légale et administrative – DILA",
+   "description": "La DILA (Direction de l'information légale et administrative) est une direction d'administration centrale des services du Premier ministre, placée (…)",
+   "category": "institutions",
    "group": "gouv",
    "verified": true
   },
@@ -3170,11 +3170,11 @@
    "verified": true
   },
   {
-   "domain": "doc.sportsdenature.gouv.fr",
-   "url": "https://doc.sportsdenature.gouv.fr/",
-   "title": "Catalogue en ligne Centre de ressources PRNSN",
-   "description": "Catalogue en ligne Centre de ressources PRNSN.",
-   "category": "autres",
+   "domain": "doc.ensm.sports.gouv.fr",
+   "url": "https://doc.ensm.sports.gouv.fr/",
+   "title": "Accueil Portal - ENSM",
+   "description": "Accueil Portal",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -3228,15 +3228,6 @@
    "url": "https://docs.pcrs.beta.gouv.fr/",
    "title": "Ressources documentaires PCRS | PCRS",
    "description": "Contenu documentaire produit dans le cadre de la startup d'état PCRS",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "docs.potentiel.beta.gouv.fr",
-   "url": "https://docs.potentiel.beta.gouv.fr/",
-   "title": "Tout sur Potentiel ! | Guide Potentiel",
-   "description": "Bienvenue sur les pages d'information de Potentiel",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -3305,11 +3296,20 @@
    "verified": true
   },
   {
-   "domain": "domifa.fabrique.social.gouv.fr",
-   "url": "https://domifa.fabrique.social.gouv.fr/",
+   "domain": "domifa.social.gouv.fr",
+   "url": "https://domifa.social.gouv.fr/",
    "title": "DomiFa : faciliter la domiciliation des personnes sans domicile stable",
    "description": "DomiFa est un outil numérique gratuit permettant aux organismes domiciliataires de simplifier la gestion de la domiciliation des personnes sans domicile stable.",
    "category": "sante",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "don.montsaintmichel.gouv.fr",
+   "url": "https://don.montsaintmichel.gouv.fr/b/mon-don",
+   "title": "Soutenez le Mont-Saint-Michel",
+   "description": "Soutenez notre association en effectuant un don",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -3361,11 +3361,11 @@
   {
    "domain": "dordogne.gouv.fr",
    "url": "https://www.dordogne.gouv.fr/",
-   "title": "Préfecture : Dordogne",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Dordogne",
+   "description": "Services de l’État en Dordogne Les services de l'État en Dordogne",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "dossierfacile.logement.gouv.fr",
@@ -3388,27 +3388,9 @@
   {
    "domain": "doubs.gouv.fr",
    "url": "https://www.doubs.gouv.fr/",
-   "title": "Préfecture : Doubs",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans le Doubs",
+   "description": "Portail de l'Etat dans le Doubs Les services de l'État dans le Doubs",
    "category": "territoires",
-   "group": "gouv",
-   "verified": false
-  },
-  {
-   "domain": "dpi.sante.gouv.fr",
-   "url": "https://dpi.sante.gouv.fr/dpi-public-webapp/app/",
-   "title": "Consultation des Déclarations Publiques d'Intérêts",
-   "description": "",
-   "category": "sante",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "dpi.valid.sante.gouv.fr",
-   "url": "https://dpi.valid.sante.gouv.fr/dpi-public-webapp/app/",
-   "title": "Request Rejected",
-   "description": "",
-   "category": "sante",
    "group": "gouv",
    "verified": true
   },
@@ -3530,6 +3512,15 @@
    "verified": true
   },
   {
+   "domain": "drees.solidarites-sante.gouv.fr",
+   "url": "https://drees.solidarites-sante.gouv.fr/",
+   "title": "Accueil | Drees | Direction de la recherche, des études, de l'évaluation et des statistiques",
+   "description": "",
+   "category": "sante",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "dreets.gouv.fr",
    "url": "https://dreets.gouv.fr/",
    "title": "Portail national des directions régionales de l'économie, de l'emploi, du travail et des solidarités",
@@ -3584,22 +3575,13 @@
    "verified": true
   },
   {
-   "domain": "droits-passagers-aeriens.aviation-civile.gouv.fr",
-   "url": "https://droits-passagers-aeriens.aviation-civile.gouv.fr/",
-   "title": "Direction générale de l'Aviation civile",
-   "description": "",
-   "category": "transports",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "drome.gouv.fr",
    "url": "https://www.drome.gouv.fr/",
-   "title": "Préfecture : Drome",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans la Drôme",
+   "description": "Portail de l'Etat en Les services de l'État dans la Drôme",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "ds-extranet-acteurs-competences.emploi.gouv.fr",
@@ -3643,6 +3625,15 @@
    "title": "Se connecter sur le site | e-Campus",
    "description": "",
    "category": "justice",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "e-collecte.igas.gouv.fr",
+   "url": "https://e-collecte.igas.gouv.fr/presentation/",
+   "title": "Accueil | collecte-pro",
+   "description": "",
+   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -3748,7 +3739,7 @@
   {
    "domain": "efpconnect.emploi.gouv.fr",
    "url": "https://efpconnect.emploi.gouv.fr/auth/realms/efp/protocol/cas/login",
-   "title": "Connexion - COLLECTEUR",
+   "title": "Connexion - AGAPE'TH",
    "description": "",
    "category": "emploi",
    "group": "gouv",
@@ -3859,6 +3850,24 @@
    "title": "Elles font la culture - Aides financières et conseils pratiques pour les photographes femmes",
    "description": "Accompagner les femmes et minorités de genre à poursuivre leur carrière artistique et culturelle",
    "category": "culture",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "emiz.zd-est.pref.gouv.fr",
+   "url": "https://emiz.zd-est.pref.gouv.fr/",
+   "title": "Etat Major Interministériel de Zone EST",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "emiz.zd-sudest.pref.gouv.fr",
+   "url": "https://emiz.zd-sudest.pref.gouv.fr/",
+   "title": "EMIZ Sud-Est",
+   "description": "",
+   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -4001,7 +4010,7 @@
    "domain": "entreprises.gouv.fr",
    "url": "https://www.entreprises.gouv.fr/",
    "title": "Accueil | Direction générale des Entreprises",
-   "description": "La Direction générale des Entreprises conçoit et met en œuvre les politiques publiques qui concourent au développement des entreprises.",
+   "description": "Afin de susciter des vocations et changer le regard que les jeunes portent sur l’industrie, la DGE organise depuis 2011 la Semaine de l’industrie, rendez-vous incontournable entre le monde professionnel et les jeunes en âge d'orientation.",
    "category": "entreprises",
    "group": "gouv",
    "verified": true
@@ -4093,15 +4102,6 @@
    "title": "ESCALE V3 - Votre navigateur n'est pas supporté",
    "description": "",
    "category": "finances",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "esds-collecte.sante.gouv.fr",
-   "url": "https://www.esds-collecte.sante.gouv.fr/SpeInteractiveCollecte/Fermeture.aspx",
-   "title": "ES-DS",
-   "description": "",
-   "category": "sante",
    "group": "gouv",
    "verified": true
   },
@@ -4207,11 +4207,11 @@
   {
    "domain": "essonne.gouv.fr",
    "url": "https://www.essonne.gouv.fr/",
-   "title": "Préfecture : Essonne",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans l'Essonne",
+   "description": "Content Management System Les services de l'État dans l'Essonne",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "esus.economie.gouv.fr",
@@ -4279,20 +4279,20 @@
   {
    "domain": "eure-et-loir.gouv.fr",
    "url": "https://www.eure-et-loir.gouv.fr/",
-   "title": "Préfecture : Eure-et-Loir",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Eure-et-Loir",
+   "description": "Portail de l'Etat en Eure-et-Loir Les services de l'État en Eure-et-Loir",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "eure.gouv.fr",
    "url": "https://www.eure.gouv.fr/",
-   "title": "eure.gouv.fr",
-   "description": "",
-   "category": "autres",
+   "title": "Accueil - Les services de l'État dans l'Eure",
+   "description": "Portail de l'État dans l'Eure Les services de l'État dans l'Eure",
+   "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "europe-en-france.gouv.fr",
@@ -4403,15 +4403,6 @@
    "verified": true
   },
   {
-   "domain": "extrarenov.anah.gouv.fr",
-   "url": "https://extrarenov.anah.gouv.fr/auth/realms/extranet_users/protocol/openid-connect/auth",
-   "title": "Se connecter à ExtraRenov'",
-   "description": "",
-   "category": "logement",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "face.din.developpement-durable.gouv.fr",
    "url": "https://face.din.developpement-durable.gouv.fr/app/",
    "title": "FACE",
@@ -4511,6 +4502,15 @@
    "verified": true
   },
   {
+   "domain": "financeurs.moncompteformation.gouv.fr",
+   "url": "https://financeurs.moncompteformation.gouv.fr/espace-public/",
+   "title": "Accueil | Portail d'information des employeurs et des financeurs | Portail d'information des employeurs et des financeurs",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "finess.esante.gouv.fr",
    "url": "https://finess.esante.gouv.fr/",
    "title": "FINESS",
@@ -4522,11 +4522,11 @@
   {
    "domain": "finistere.gouv.fr",
    "url": "https://www.finistere.gouv.fr/",
-   "title": "Préfecture : Finistere",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Finistère",
+   "description": "Portail de l'Etat dans le Finistère Les services de l'État en Finistère",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "fluvial.developpement-durable.gouv.fr",
@@ -4565,6 +4565,15 @@
    "verified": true
   },
   {
+   "domain": "form.douane.gouv.fr",
+   "url": "https://form.douane.gouv.fr/",
+   "title": "Service indisponible – douane.gouv.fr",
+   "description": "",
+   "category": "finances",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "formalites.entreprises.gouv.fr",
    "url": "https://formalites.entreprises.gouv.fr/",
    "title": "Accueil | Formalités d'entreprises",
@@ -4597,15 +4606,6 @@
    "title": "OFFRE DE FORMATION - CREPS Rhône-Alpes",
    "description": "Le CREPS, centre de formation aux métiers du sport. Les diplômes : BP JEPS - DE JEPS - DES JEPS - Autres certificats. Les activités : aquatique, subaquatique, équestre, gymnique de la forme et de la force, de montagne, nautique, activités physiques pour tous, athlétisme, danse, golf, sports collect…",
    "category": "culture",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "formation.onisr.interieur.gouv.fr",
-   "url": "https://formation.onisr.interieur.gouv.fr/",
-   "title": "TRAxy Formation - Maintenance",
-   "description": "",
-   "category": "emploi",
    "group": "gouv",
    "verified": true
   },
@@ -4709,6 +4709,15 @@
    "verified": true
   },
   {
+   "domain": "france-renov.gouv.fr",
+   "url": "https://france-renov.gouv.fr/",
+   "title": "Le service public de rénovation de l'habitat | France Rénov'",
+   "description": "Vous avez un projet de rénovation énergétique ou un projet de réhabilitation de votre logement, France Rénov' vous guide",
+   "category": "logement",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "france-services.gouv.fr",
    "url": "https://www.france-services.gouv.fr/",
    "title": "Accueil | France services",
@@ -4768,6 +4777,24 @@
    "title": "Fonds social européen - Home | Les programmes nationaux du FSE+ et du FTJ",
    "description": "Découvrez le Fonds social européen + (FSE+), son rôle dans l’emploi, l’inclusion sociale et les compétences, ainsi que les appels à projets et actualités.",
    "category": "sante",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "funnel-ui.service-civique.gouv.fr",
+   "url": "https://funnel-ui.service-civique.gouv.fr/",
+   "title": "Sign in - Matomo",
+   "description": "free/libre analytics platform",
+   "category": "culture",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "funnel.service-civique.gouv.fr",
+   "url": "https://funnel.service-civique.gouv.fr/",
+   "title": "Sign in - Matomo",
+   "description": "free/libre analytics platform",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -4871,6 +4898,15 @@
    "verified": true
   },
   {
+   "domain": "geo.api.gouv.fr",
+   "url": "https://geo.api.gouv.fr/",
+   "title": "geo.api.gouv.fr | geo.api.gouv.fr",
+   "description": "Interrogez les référentiels géographiques plus facilement.",
+   "category": "numerique",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "geoinformations.developpement-durable.gouv.fr",
    "url": "https://www.geoinformations.developpement-durable.gouv.fr/",
    "title": "Accueil | GéoInformations - Espace de l'information géographique",
@@ -4963,11 +4999,11 @@
   {
    "domain": "gers.gouv.fr",
    "url": "https://www.gers.gouv.fr/",
-   "title": "Préfecture : Gers",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans le Gers",
+   "description": "Portail de l'Etat dans le Gers Les services de l'État dans le Gers",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "gestion.agorha.agriculture.gouv.fr",
@@ -5017,11 +5053,11 @@
   {
    "domain": "gironde.gouv.fr",
    "url": "https://www.gironde.gouv.fr/",
-   "title": "Préfecture : Gironde",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Gironde",
+   "description": "Les services de l'Etat en Gironde Les services de l'État en Gironde",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "girophares.archives-nationales.culture.gouv.fr",
@@ -5029,15 +5065,6 @@
    "title": "Page d'accueil | Girophares, projets collaboratifs de transcription et d’indexation des Archives nationales de France.",
    "description": "",
    "category": "culture",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "gitlab-forge.din.developpement-durable.gouv.fr",
-   "url": "https://gitlab-forge.din.developpement-durable.gouv.fr/users/sign_in",
-   "title": "Sign in · GitLab",
-   "description": "GitLab CE de la Forge",
-   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -5074,6 +5101,15 @@
    "title": "DREETS Grand Est",
    "description": "Direction régionale de l'économie, de l'emploi, du travail et des solidarités Grand Est",
    "category": "territoires",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "grandest-scdd.din.developpement-durable.gouv.fr",
+   "url": "https://grandest-scdd.din.developpement-durable.gouv.fr/login",
+   "title": "GrandEst - SCDD",
+   "description": "Redmine",
+   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -5116,18 +5152,18 @@
   {
    "domain": "guadeloupe.gouv.fr",
    "url": "https://www.guadeloupe.gouv.fr/",
-   "title": "guadeloupe.gouv.fr",
-   "description": "",
-   "category": "autres",
+   "title": "Accueil - Les services de l'État en Guadeloupe",
+   "description": "Portail de l'Etat en Guadeloupe Les services de l'État en Guadeloupe",
+   "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
-   "domain": "guichet-unique-obstacles.aviation-civile.gouv.fr",
-   "url": "https://guichet-unique-obstacles.aviation-civile.gouv.fr/",
-   "title": "Accueil | Guichet unique urbanisme et obstacles",
+   "domain": "guide-continuite-activite.sgdsn.gouv.fr",
+   "url": "https://guide-continuite-activite.sgdsn.gouv.fr/",
+   "title": "SGDSN -",
    "description": "",
-   "category": "transports",
+   "category": "institutions",
    "group": "gouv",
    "verified": true
   },
@@ -5170,11 +5206,11 @@
   {
    "domain": "guyane.gouv.fr",
    "url": "https://www.guyane.gouv.fr/",
-   "title": "guyane.gouv.fr",
-   "description": "",
-   "category": "autres",
+   "title": "Accueil - Les services de l'État en Guyane",
+   "description": "Portail de l'Etat en Guyane Les services de l'État en Guyane",
+   "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "handicap.agriculture.gouv.fr",
@@ -5224,20 +5260,20 @@
   {
    "domain": "haut-rhin.gouv.fr",
    "url": "https://www.haut-rhin.gouv.fr/",
-   "title": "Préfecture : Haut-Rhin",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans le Haut-Rhin",
+   "description": "Portail de l'Etat dans le Haut-Rhin Les services de l'État dans le Haut-Rhin",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-corse.gouv.fr",
    "url": "https://www.haute-corse.gouv.fr/",
-   "title": "Préfecture : Haute-Corse",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Corse",
+   "description": "Portail de l'Etat en Les services de l'État en Haute-Corse",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-garonne.gouv.fr",
@@ -5251,65 +5287,65 @@
   {
    "domain": "haute-loire.gouv.fr",
    "url": "https://www.haute-loire.gouv.fr/",
-   "title": "Préfecture : Haute-Loire",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Loire",
+   "description": "Portail de l'Etat en Les services de l'État en Haute-Loire",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-marne.gouv.fr",
    "url": "https://www.haute-marne.gouv.fr/",
-   "title": "Préfecture : Haute-Marne",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Marne",
+   "description": "Portail de l'Etat en Les services de l'État en Haute-Marne",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-saone.gouv.fr",
    "url": "https://www.haute-saone.gouv.fr/",
-   "title": "Préfecture : Haute-Saone",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Saône",
+   "description": "Portail de l'État en Haute-Saône Les services de l'État en Haute-Saône",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-savoie.gouv.fr",
    "url": "https://www.haute-savoie.gouv.fr/",
-   "title": "Préfecture : Haute-Savoie",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Savoie",
+   "description": "portail de l’État en Haute-Savoie Les services de l'État en Haute-Savoie",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "haute-vienne.gouv.fr",
    "url": "https://www.haute-vienne.gouv.fr/",
-   "title": "Préfecture : Haute-Vienne",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Haute-Vienne",
+   "description": "Le portail des services de l'Etat en Haute-Vienne Les services de l'État en Haute-Vienne",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "hautes-alpes.gouv.fr",
    "url": "https://www.hautes-alpes.gouv.fr/",
-   "title": "Préfecture : Hautes-Alpes",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans les Hautes-Alpes",
+   "description": "Portail de l'Etat en Les services de l'État dans les Hautes-Alpes",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "hautes-pyrenees.gouv.fr",
    "url": "https://www.hautes-pyrenees.gouv.fr/",
-   "title": "Préfecture : Hautes-Pyrenees",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans les Hautes-Pyrénées",
+   "description": "Portail de l'Etat en Les services de l'État dans les Hautes-Pyrénées",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "hauts-de-france.developpement-durable.gouv.fr",
@@ -5341,11 +5377,11 @@
   {
    "domain": "hauts-de-seine.gouv.fr",
    "url": "https://www.hauts-de-seine.gouv.fr/",
-   "title": "Préfecture : Hauts-de-Seine",
-   "description": "",
+   "title": "Accueil - Les services de l'État dans Hauts-de-Seine",
+   "description": "Les services de l'État dans Hauts-de-Seine",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "hclpd.gouv.fr",
@@ -5357,13 +5393,22 @@
    "verified": true
   },
   {
-   "domain": "herault.gouv.fr",
-   "url": "https://www.herault.gouv.fr/",
-   "title": "Préfecture : Herault",
+   "domain": "hcsf.gouv.fr",
+   "url": "https://hcsf.gouv.fr/",
+   "title": "hcsf.gouv.fr",
    "description": "",
-   "category": "territoires",
+   "category": "autres",
    "group": "gouv",
    "verified": false
+  },
+  {
+   "domain": "herault.gouv.fr",
+   "url": "https://www.herault.gouv.fr/",
+   "title": "Accueil - Les services de l'État dans l' Hérault",
+   "description": "Portail de l'Etat dans l'Hérault Les services de l'État dans l' Hérault",
+   "category": "territoires",
+   "group": "gouv",
+   "verified": true
   },
   {
    "domain": "histoire-dac.developpement-durable.gouv.fr",
@@ -5420,15 +5465,6 @@
    "verified": true
   },
   {
-   "domain": "horizon-europe.gouv.fr",
-   "url": "https://www.horizon-europe.gouv.fr/",
-   "title": "Accueil | Horizon-europe.gouv.fr",
-   "description": "Horizon-europe.gouv.fr",
-   "category": "defense",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "hub-agora.moncompteformation.gouv.fr",
    "url": "https://hub-agora.moncompteformation.gouv.fr/espace-public/",
    "title": "Hub de données Agora | Hub de données Agora",
@@ -5451,6 +5487,15 @@
    "url": "https://hubee.numerique.gouv.fr/",
    "title": "Hub d'Echange de l'Etat",
    "description": "",
+   "category": "numerique",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "ia.numerique.gouv.fr",
+   "url": "https://ia.numerique.gouv.fr/",
+   "title": "Accueil IA dans l'État — IA dans l'État",
+   "description": "Améliorer les services publics grâce à l’IA Administrations, ministères, opérateurs, agents publics : nous construisons ensemble la stratégie et les briques d'IA dont l'État a besoin pour mieux servir les citoyens et faciliter le travail des agents.",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -5573,15 +5618,6 @@
    "verified": true
   },
   {
-   "domain": "ih2ef.gouv.fr",
-   "url": "https://www.ih2ef.gouv.fr/",
-   "title": "Accueil | IH2EF",
-   "description": "IH2EF",
-   "category": "autres",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "ihm-pva.timbres.ants.gouv.fr",
    "url": "https://ihm-pva.timbres.ants.gouv.fr/",
    "title": "Qualification",
@@ -5593,11 +5629,11 @@
   {
    "domain": "ille-et-vilaine.gouv.fr",
    "url": "https://www.ille-et-vilaine.gouv.fr/",
-   "title": "Préfecture : Ille-et-Vilaine",
-   "description": "",
+   "title": "Accueil - Les services de l'État en Ille-et-Vilaine",
+   "description": "Portail de l'Etat en Ille-et-Vilaine Les services de l'État en Ille-et-Vilaine",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "impots.gouv.fr",
@@ -5656,20 +5692,20 @@
   {
    "domain": "indre-et-loire.gouv.fr",
    "url": "https://www.indre-et-loire.gouv.fr/",
-   "title": "Préfecture : Indre-et-Loire",
+   "title": "Les services de l'Etat | Les services de l'État en Indre-et-Loire",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "indre.gouv.fr",
    "url": "https://www.indre.gouv.fr/",
-   "title": "Préfecture : Indre",
+   "title": "Les services de l'Etat | Les services de l'État dans l'Indre",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "ines.enseignementsup-recherche.gouv.fr",
@@ -5688,6 +5724,15 @@
    "category": "environnement",
    "group": "gouv",
    "verified": true
+  },
+  {
+   "domain": "info.gouv.fr",
+   "url": "https://info.gouv.fr/",
+   "title": "info.gouv.fr",
+   "description": "",
+   "category": "institutions",
+   "group": "gouv",
+   "verified": false
   },
   {
    "domain": "info.osmose2.din.developpement-durable.gouv.fr",
@@ -5728,8 +5773,8 @@
   {
    "domain": "infolettre.communaute.chorus-pro.gouv.fr",
    "url": "https://infolettre.communaute.chorus-pro.gouv.fr/",
-   "title": "Gestion d'abonnement de la lettre Chorus Pro",
-   "description": "",
+   "title": "Inscription aux lettres d’information | Gestion d'abonnement de la lettre Chorus Pro",
+   "description": "Inscrivez-vous aux lettres d’information de Gestion d'abonnement de la lettre Chorus Pro. Sélectionnez vos abonnements et recevez les dernières actualités par e-mail.",
    "category": "autres",
    "group": "gouv",
    "verified": true
@@ -5870,6 +5915,15 @@
    "verified": true
   },
   {
+   "domain": "invite.contacts-demarches.interieur.gouv.fr",
+   "url": "https://invite.contacts-demarches.interieur.gouv.fr/",
+   "title": "Saisine des services de l'Etat par voie électronique",
+   "description": "Le site officiel de saisine des services de l’État par voie électronique",
+   "category": "justice",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "ira-bastia.gouv.fr",
    "url": "https://ira-bastia.gouv.fr/",
    "title": "IRA Bastia - Institut régional d’administration de Bastia",
@@ -5934,8 +5988,8 @@
   },
   {
    "domain": "ira-nantes.gouv.fr",
-   "url": "https://www.ira-nantes.gouv.fr/",
-   "title": "IRA de Nantes | Institut Régional d'Administration Nantes",
+   "url": "https://ira-nantes.gouv.fr/",
+   "title": "IRA Nantes – Institut Régional d'Administration de Nantes",
    "description": "",
    "category": "institutions",
    "group": "gouv",
@@ -5965,6 +6019,15 @@
    "title": "Maintenance en cours",
    "description": "",
    "category": "transports",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "isis.telepac.agriculture.gouv.fr",
+   "url": "https://isis.telepac.agriculture.gouv.fr/telepac/auth/accueil.action",
+   "title": "Telepac - Téléservices des aides de la PAC",
+   "description": "",
+   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -6114,12 +6177,21 @@
   },
   {
    "domain": "justice.gouv.fr",
-   "url": "https://www.justice.gouv.fr/espace-presse",
-   "title": "Espace Presse | Ministère de la justice",
+   "url": "https://www.justice.gouv.fr/",
+   "title": "Page d'accueil | Ministère de la justice",
    "description": "",
    "category": "justice",
    "group": "gouv",
    "verified": true
+  },
+  {
+   "domain": "kiosque-actu.gouv.fr",
+   "url": "https://kiosque-actu.gouv.fr/",
+   "title": "kiosque-actu.gouv.fr",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": false
   },
   {
    "domain": "kiosque-sig.gouv.fr",
@@ -6403,11 +6475,11 @@
   {
    "domain": "loiret.gouv.fr",
    "url": "https://www.loiret.gouv.fr/",
-   "title": "Préfecture : Loiret",
+   "title": "Les services de l'Etat | Les services de l'État dans le Loiret",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "lot-et-garonne.gouv.fr",
@@ -6446,19 +6518,10 @@
    "verified": true
   },
   {
-   "domain": "maestro.beta.gouv.fr",
-   "url": "https://maestro.beta.gouv.fr/",
-   "title": "Maestro - Surveillance et contrôle officiel à la production primaire végétale",
-   "description": "L’outil numérique Maestro facilite la saisie et le partage d’informations entre les acteurs de la surveillance et du contrôle officiel à la production primaire végétale.",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "mag-aife.communaute.chorus-pro.gouv.fr",
    "url": "https://mag-aife.communaute.chorus-pro.gouv.fr/",
-   "title": "Gestion d'abonnement de la lettre \"Le Mag’AIFE\"",
-   "description": "",
+   "title": "Inscription aux lettres d’information | Gestion d'abonnement de la lettre \"Le Mag’AIFE\"",
+   "description": "Inscrivez-vous aux lettres d’information de Gestion d'abonnement de la lettre \"Le Mag’AIFE\". Sélectionnez vos abonnements et recevez les dernières actualités par e-mail.",
    "category": "autres",
    "group": "gouv",
    "verified": true
@@ -6493,8 +6556,8 @@
   {
    "domain": "maisondelautisme.gouv.fr",
    "url": "https://maisondelautisme.gouv.fr/",
-   "title": "Bienvenue à la Maison de l'autisme - accueil",
-   "description": "La Maison de l'autisme accueille les personnes autistes, leurs proches et les professionnels pour les guider et les accompagner au quotidien.",
+   "title": "Maison de l'autisme - Accueil",
+   "description": "Maison de l'autisme : site national d'informations pour toutes les personnes concernées par l'autisme et ses troubles associés. Retrouvez des ressources, diagnostics et formations.",
    "category": "autres",
    "group": "gouv",
    "verified": true
@@ -6507,6 +6570,15 @@
    "category": "territoires",
    "group": "gouv",
    "verified": false
+  },
+  {
+   "domain": "mandoline.social.gouv.fr",
+   "url": "https://mandoline.social.gouv.fr/",
+   "title": "Mandoline",
+   "description": "",
+   "category": "sante",
+   "group": "gouv",
+   "verified": true
   },
   {
    "domain": "maprimerenov.gouv.fr",
@@ -6574,11 +6646,11 @@
   {
    "domain": "martinique.gouv.fr",
    "url": "https://www.martinique.gouv.fr/",
-   "title": "martinique.gouv.fr",
+   "title": "Les services de l'Etat | Les services de l’État en Martinique",
    "description": "",
-   "category": "autres",
+   "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "masecurite.interieur.gouv.fr",
@@ -6672,7 +6744,7 @@
   },
   {
    "domain": "mediatheque.interieur.gouv.fr",
-   "url": "https://mediatheque.interieur.gouv.fr/minint-dicom/identification;jsessionid=9892E86B3315FFCE8E80066889ED37CF.f2",
+   "url": "https://mediatheque.interieur.gouv.fr/minint-dicom/identification;jsessionid=E9387F0E0C09889B278D8CD5457900FC.f2",
    "title": "Keepeek - Identification",
    "description": "",
    "category": "justice",
@@ -6712,15 +6784,6 @@
    "title": "Connexion - Medlé",
    "description": "",
    "category": "sante",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "medrano-formations-ws.dsac.aviation-civile.gouv.fr",
-   "url": "https://medrano-formations-ws.dsac.aviation-civile.gouv.fr/",
-   "title": "Medrano",
-   "description": "",
-   "category": "transports",
    "group": "gouv",
    "verified": true
   },
@@ -6788,15 +6851,6 @@
    "verified": true
   },
   {
-   "domain": "mesads.beta.gouv.fr",
-   "url": "https://mesads.beta.gouv.fr/",
-   "title": "Accueil - découvrez MesADS",
-   "description": "Trouvez comment utiliser MesADS en sélectionnant votre profil: gestionnaire ADS, chauffeur de taxi, propriétaire de taxis relais, ou autre.",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "mesdemarches.agriculture.gouv.fr",
    "url": "https://mesdemarches.agriculture.gouv.fr/",
    "title": "Catalogue des démarches du ministère de l'agriculture — Mes démarches",
@@ -6838,6 +6892,15 @@
    "title": "Accueil — MesServices.etudiant.gouv.fr",
    "description": "",
    "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "meta.a-just.beta.gouv.fr",
+   "url": "https://meta.a-just.beta.gouv.fr/",
+   "title": "Metabase",
+   "description": "",
+   "category": "numerique",
    "group": "gouv",
    "verified": true
   },
@@ -6950,8 +7013,8 @@
    "verified": true
   },
   {
-   "domain": "mon-domifa.fabrique.social.gouv.fr",
-   "url": "https://mon-domifa.fabrique.social.gouv.fr/",
+   "domain": "mon-domifa.social.gouv.fr",
+   "url": "https://mon-domifa.social.gouv.fr/",
    "title": "Mon DomiFa : portail des usagers",
    "description": "Mon DomiFa, le portail qui permet aux domiciliés de vérifier l'arrivée de courriers au sein de leur structure",
    "category": "sante",
@@ -7103,6 +7166,15 @@
    "verified": true
   },
   {
+   "domain": "moodle.insp.gouv.fr",
+   "url": "https://moodle.insp.gouv.fr/login/index.php",
+   "title": "Se connecter sur le site | Institut National du Service Public",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "morbihan.gouv.fr",
    "url": "https://www.morbihan.gouv.fr/",
    "title": "Préfecture : Morbihan",
@@ -7166,15 +7238,6 @@
    "verified": true
   },
   {
-   "domain": "nomade1.din.developpement-durable.gouv.fr",
-   "url": "https://nomade1.din.developpement-durable.gouv.fr/my.logout.php3",
-   "title": "BIG-IP logout page",
-   "description": "",
-   "category": "environnement",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "nomade2.din.developpement-durable.gouv.fr",
    "url": "https://nomade2.din.developpement-durable.gouv.fr/my.logout.php3",
    "title": "BIG-IP logout page",
@@ -7207,6 +7270,15 @@
    "title": "Directions régionales de l'économie, de l'emploi, du travail et des solidarités (DREETS)",
    "description": "Le portail des Dreets regroupe les Directions régionales de l'économie, de l'emploi, du travail et des solidarités (DREETS), en Île-de-France, la (…)",
    "category": "emploi",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "normandie.gouv.fr",
+   "url": "https://www.normandie.gouv.fr/",
+   "title": "Les services de l'Etat | Les services de l'État en région Normandie",
+   "description": "",
+   "category": "territoires",
    "group": "gouv",
    "verified": true
   },
@@ -7292,15 +7364,6 @@
    "verified": true
   },
   {
-   "domain": "nouvelle-elettre.developpement-durable.gouv.fr",
-   "url": "https://nouvelle-elettre.developpement-durable.gouv.fr/",
-   "title": "Plateforme Infolettre INTERNET",
-   "description": "",
-   "category": "environnement",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "nouvelles-chances.gouv.fr",
    "url": "https://www.nouvelles-chances.gouv.fr/",
    "title": "nouvelles-chances.gouv.fr",
@@ -7342,15 +7405,6 @@
    "title": "ART-DECOR® CUSTOMER CLUSTER MEMBER",
    "description": "",
    "category": "culture",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "object.infra.data.gouv.fr",
-   "url": "https://object.infra.data.gouv.fr/",
-   "title": "MinIO Console",
-   "description": "MinIO Console",
-   "category": "numerique",
    "group": "gouv",
    "verified": true
   },
@@ -7472,6 +7526,15 @@
    "verified": true
   },
   {
+   "domain": "occitanie.gouv.fr",
+   "url": "https://www.occitanie.gouv.fr/",
+   "title": "Les services de l'Etat | Les services de l’État en région Occitanie",
+   "description": "",
+   "category": "territoires",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "oce-tnaau.interieur.gouv.fr",
    "url": "https://www.oce-tnaau.interieur.gouv.fr/",
    "title": "Tnaau",
@@ -7490,17 +7553,8 @@
    "verified": true
   },
   {
-   "domain": "oceane-candidat.dsac.aviation-civile.gouv.fr",
-   "url": "https://oceane-candidat.dsac.aviation-civile.gouv.fr/",
-   "title": "OCEANE Portail Candidats",
-   "description": "",
-   "category": "transports",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "octave.developpement-durable.gouv.fr",
-   "url": "https://octave.developpement-durable.gouv.fr/public/accueil;jsessionid=CBA00F7C902057D0ED087448CD4FA236",
+   "url": "https://octave.developpement-durable.gouv.fr/public/accueil;jsessionid=7296ED30E41581FE8C8AEE78BC3A91AA",
    "title": "OCTAVE - Accueil - Octave",
    "description": "Template HTML5 MEDDE",
    "category": "environnement",
@@ -7522,6 +7576,24 @@
    "title": "Odyssée",
    "description": "",
    "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "odyssee.finances.gouv.fr",
+   "url": "https://odyssee.finances.gouv.fr/Odyssee/Login/FormType/B2",
+   "title": "Odyssee v1.18",
+   "description": "",
+   "category": "finances",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "of.moncompteformation.gouv.fr",
+   "url": "https://of.moncompteformation.gouv.fr/espace-public/",
+   "title": "Accueil | Portail d’information des organismes de formation | Portail d’information des organismes de formation",
+   "description": "",
+   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -7562,15 +7634,6 @@
    "verified": false
   },
   {
-   "domain": "onisr.interieur.gouv.fr",
-   "url": "https://onisr.interieur.gouv.fr/",
-   "title": "Portail onisr",
-   "description": "",
-   "category": "justice",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "onisr.securite-routiere.gouv.fr",
    "url": "https://www.onisr.securite-routiere.gouv.fr/",
    "title": "Accueil | Observatoire national interministériel de la sécurité routière",
@@ -7600,7 +7663,7 @@
   {
    "domain": "opm.justice.gouv.fr",
    "url": "https://opm.justice.gouv.fr/",
-   "title": "Portail OPM | OPM - Officiers publics ou ministériels",
+   "title": "Site en cours de maintenance | Justice.fr",
    "description": "",
    "category": "justice",
    "group": "gouv",
@@ -7675,6 +7738,15 @@
    "title": "Je sollicite le Chatbot",
    "description": "",
    "category": "finances",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "osiris.extranet.jeunesse-sports.gouv.fr",
+   "url": "https://osiris.extranet.jeunesse-sports.gouv.fr/Login/Identification",
+   "title": "Osiris PR",
+   "description": "",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -7877,6 +7949,15 @@
    "verified": true
   },
   {
+   "domain": "paysage.enseignementsup-recherche.gouv.fr",
+   "url": "https://paysage.enseignementsup-recherche.gouv.fr/",
+   "title": "Paysage",
+   "description": "Plateforme d'échanges et d'informations de la DGESIP et de la DGRI",
+   "category": "education",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "paysages.auvergne-rhone-alpes.gouv.fr",
    "url": "https://www.paysages.auvergne-rhone-alpes.gouv.fr/",
    "title": "Accueil | Centre de ressources régional des paysages d'Auvergne-Rhône-Alpes",
@@ -7958,6 +8039,24 @@
    "verified": true
   },
   {
+   "domain": "peren.gouv.fr",
+   "url": "https://www.peren.gouv.fr/fr/",
+   "title": "Accueil | PEReN",
+   "description": "Site web institutionnel du PEReN",
+   "category": "institutions",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "permanence.zd-nord.pref.gouv.fr",
+   "url": "https://www.permanence.zd-nord.pref.gouv.fr/",
+   "title": "Zone de Défense et de Sécurité Nord",
+   "description": "SGAMI-NORD / DSIC - ASTREINTES TECHNIQUES",
+   "category": "defense",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "pfc.eservices.esante.gouv.fr",
    "url": "https://pfc.eservices.esante.gouv.fr/pfcng-ihm/authentication.xhtml",
    "title": "ANS - Plateforme IGC-Santé",
@@ -7972,6 +8071,15 @@
    "title": "PHI 67",
    "description": "",
    "category": "autres",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "phototheque.jeunesse-sports.gouv.fr",
+   "url": "https://phototheque.jeunesse-sports.gouv.fr/ministeredessports/identification;jsessionid=9043F5AE996FE23105438BB2DB11287E.f2",
+   "title": "Keepeek - Identification",
+   "description": "",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -8012,22 +8120,13 @@
    "verified": true
   },
   {
-   "domain": "pjm.social.gouv.fr",
-   "url": "https://pjm.social.gouv.fr/index.html",
-   "title": "Portail de la Protection Juridique des Majeurs",
+   "domain": "plan.gouv.fr",
+   "url": "https://www.plan.gouv.fr/",
+   "title": "plan.gouv.fr",
    "description": "",
-   "category": "sante",
+   "category": "autres",
    "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "plan60000.enseignementsup-recherche.gouv.fr",
-   "url": "https://plan60000.enseignementsup-recherche.gouv.fr/user/login",
-   "title": "Mon Profil | CLEF",
-   "description": "",
-   "category": "education",
-   "group": "gouv",
-   "verified": true
+   "verified": false
   },
   {
    "domain": "planbatimentdurable.developpement-durable.gouv.fr",
@@ -8248,8 +8347,8 @@
   {
    "domain": "portail.ecole.orcet.developpement-durable.gouv.fr",
    "url": "https://portail.ecole.orcet.developpement-durable.gouv.fr/",
-   "title": "ORCET",
-   "description": "ORCET",
+   "title": "Maintenance en cours",
+   "description": "",
    "category": "education",
    "group": "gouv",
    "verified": true
@@ -8552,6 +8651,15 @@
    "verified": true
   },
   {
+   "domain": "rapport-nav.din.developpement-durable.gouv.fr",
+   "url": "https://rapport-nav.din.developpement-durable.gouv.fr/",
+   "title": "RapportNav",
+   "description": "Application de rapport de navigation",
+   "category": "environnement",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "rdv.anct.gouv.fr",
    "url": "https://rdv.anct.gouv.fr/",
    "title": "Accueil - RDV Service PublicRDV Service Public",
@@ -8615,6 +8723,15 @@
    "verified": true
   },
   {
+   "domain": "recherche.gouv.fr",
+   "url": "https://www.recherche.gouv.fr/",
+   "title": "recherche.gouv.fr",
+   "description": "",
+   "category": "education",
+   "group": "gouv",
+   "verified": false
+  },
+  {
    "domain": "recherchesuccessionsvacantes.impots.gouv.fr",
    "url": "https://recherchesuccessionsvacantes.impots.gouv.fr/",
    "title": "Portail Successions Vacantes - Recherche une succession vacante pour un défunt domicilié en France",
@@ -8635,7 +8752,7 @@
   {
    "domain": "recrutement.agriculture.gouv.fr",
    "url": "https://recrutement.agriculture.gouv.fr/",
-   "title": "Découvrez nos offres d'emploi partout en France (page 1 sur 60) | Ministère de l'agriculture de la souveraineté alimentaire | Page Accueil",
+   "title": "Découvrez nos offres d'emploi partout en France (page 1 sur 39) | Ministère de l'agriculture de la souveraineté alimentaire | Page Accueil",
    "description": "Découvrez nos offres d'emploi",
    "category": "environnement",
    "group": "gouv",
@@ -8656,15 +8773,6 @@
    "title": "Site Recrutement du ministère de l'éducation nationale",
    "description": "",
    "category": "education",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "redevancephyto.developpement-durable.gouv.fr",
-   "url": "https://redevancephyto.developpement-durable.gouv.fr/",
-   "title": "Redevance phyto & traçabilité des ventes - Accueil",
-   "description": "Redevance phyto & traçabilité des ventes : déclaration annuelle en ligne des ventes de produits phytosanitaires au titre de la redevance pour pollutions diffuses",
-   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -8993,15 +9101,6 @@
    "verified": true
   },
   {
-   "domain": "rnb-api.beta.gouv.fr",
-   "url": "https://rnb-api.beta.gouv.fr/",
-   "title": "RNB",
-   "description": "",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "rni.phm.education.gouv.fr",
    "url": "https://rni.phm.education.gouv.fr/moncompte/",
    "title": "Mon authentification renforcée",
@@ -9283,11 +9382,11 @@
   {
    "domain": "securite-routiere.gouv.fr",
    "url": "https://www.securite-routiere.gouv.fr/",
-   "title": "Sécurité Routière - Vivre Ensemble | Accueil",
-   "description": "La Sécurité routière protège les usagers de la route en luttant contre toutes les causes d'accidents.",
+   "title": "securite-routiere.gouv.fr",
+   "description": "",
    "category": "transports",
    "group": "gouv",
-   "verified": true
+   "verified": false
   },
   {
    "domain": "securiteautravail.gouv.fr",
@@ -9301,29 +9400,29 @@
   {
    "domain": "seine-et-marne.gouv.fr",
    "url": "https://www.seine-et-marne.gouv.fr/",
-   "title": "Préfecture : Seine-et-Marne",
+   "title": "Les services de l'Etat | Les services de l’État en Seine-et-Marne",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "seine-maritime.gouv.fr",
    "url": "https://www.seine-maritime.gouv.fr/",
-   "title": "Préfecture : Seine-Maritime",
-   "description": "",
-   "category": "territoires",
+   "title": "Accueil - Les services de l'État en Seine-Maritime",
+   "description": "l'Etat à votre service en Seine-Maritime Les services de l'État en Seine-Maritime",
+   "category": "transports",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "seine-saint-denis.gouv.fr",
    "url": "https://www.seine-saint-denis.gouv.fr/",
-   "title": "Préfecture : Seine-Saint-Denis",
+   "title": "Les services de l'Etat | Les services de l’État en Seine-Saint-Denis",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "selfy.din.developpement-durable.gouv.fr",
@@ -9452,33 +9551,6 @@
    "verified": true
   },
   {
-   "domain": "siaef.dgef.interieur.gouv.fr",
-   "url": "https://siaef.dgef.interieur.gouv.fr/sejour/",
-   "title": "SI AEF - Système d'Information de l'Administration des Étrangers en France.",
-   "description": "",
-   "category": "justice",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "siap-ecole.apilos.beta.gouv.fr",
-   "url": "https://siap-ecole.apilos.beta.gouv.fr/",
-   "title": "Greetings from a sample Python app built with the Django framework!",
-   "description": "Deploying your own Python/Django app on Scalingo is as easy as pie: JUST CLICK THIS BUTTON! It will be up in less than 2 minutes!",
-   "category": "education",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "siap-integration.apilos.beta.gouv.fr",
-   "url": "https://siap-integration.apilos.beta.gouv.fr/",
-   "title": "Greetings from a sample Python app built with the Django framework!",
-   "description": "Deploying your own Python/Django app on Scalingo is as easy as pie: JUST CLICK THIS BUTTON! It will be up in less than 2 minutes!",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "siap.logement.gouv.fr",
    "url": "https://siap.logement.gouv.fr/",
    "title": "SIAP",
@@ -9515,20 +9587,20 @@
    "verified": true
   },
   {
+   "domain": "sig.gouv.fr",
+   "url": "https://www.sig.gouv.fr/",
+   "title": "sig.gouv.fr",
+   "description": "",
+   "category": "autres",
+   "group": "gouv",
+   "verified": false
+  },
+  {
    "domain": "sig.ville.gouv.fr",
    "url": "https://sig.ville.gouv.fr/",
    "title": "SIG Politique de la Ville",
    "description": "Système d'Information Géographique de la Politique de la Ville édité par la Secrétariat Général du Comité Interministériel des Villes",
    "category": "autres",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "signal.conso.gouv.fr",
-   "url": "https://signal.conso.gouv.fr/fr",
-   "title": "SignalConso, un service public pour les consommateurs",
-   "description": "Signalez des problèmes de consommation et aidez à améliorer la protection des consommateurs en informant la répression des fraudes.",
-   "category": "entreprises",
    "group": "gouv",
    "verified": true
   },
@@ -9749,11 +9821,11 @@
    "verified": true
   },
   {
-   "domain": "sites.beta.gouv.fr",
-   "url": "https://sites.beta.gouv.fr/",
-   "title": "Créez un site officiel avec le Système de Design de l'État (DSFR) — Sites Conformes",
-   "description": "Publiez un site internet conforme aux standards de l’État, avec le Système de Design de l'État (DSFR), et accessible, facilement. Sites Conformes est un outil de gestion de sites internet (CMS) proposé par la Direction Interministérielle du Numérique (DINUM) aux administrations.",
-   "category": "numerique",
+   "domain": "siv.archives-nationales.culture.gouv.fr",
+   "url": "https://www.siv.archives-nationales.culture.gouv.fr/siv/cms/content/display.action",
+   "title": "Accueil - Salle de lecture virtuelle",
+   "description": "",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -10163,15 +10235,6 @@
    "verified": true
   },
   {
-   "domain": "status.tchap.beta.gouv.fr",
-   "url": "https://status.tchap.beta.gouv.fr/",
-   "title": "Tchap Status",
-   "description": "Tchap Status",
-   "category": "numerique",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "status.tchap.numerique.gouv.fr",
    "url": "https://status.tchap.numerique.gouv.fr/en/",
    "title": "Tchap - Etat des services",
@@ -10184,7 +10247,7 @@
    "domain": "status.trackdechets.beta.gouv.fr",
    "url": "https://status.trackdechets.beta.gouv.fr/",
    "title": "Trackdechets API status page",
-   "description": "Status on last indexing (16 Nov 12:18 UTC) → 100% uptime (1 month) · 117 ms average response time · 0.99 Apdex (0.5s)",
+   "description": "Status on last indexing (23 Nov 13:57 UTC) → 100% uptime (1 month) · 83 ms average response time · 0.99 Apdex (0.5s)",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -10307,6 +10370,15 @@
    "verified": true
   },
   {
+   "domain": "support.assistance.emploi.gouv.fr",
+   "url": "https://support.assistance.emploi.gouv.fr/servicedesk/customer/portals",
+   "title": "Jira Service Management",
+   "description": "",
+   "category": "emploi",
+   "group": "gouv",
+   "verified": true
+  },
+  {
    "domain": "support.cartes.ants.gouv.fr",
    "url": "https://www.support.cartes.ants.gouv.fr/",
    "title": "[ Site de diagnostic du poste de travail ]",
@@ -10330,6 +10402,15 @@
    "title": "DGAFP",
    "description": "",
    "category": "institutions",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "support.snu.gouv.fr",
+   "url": "https://support.snu.gouv.fr/base-de-connaissance",
+   "title": "SNU - Base de connaissance",
+   "description": "",
+   "category": "culture",
    "group": "gouv",
    "verified": true
   },
@@ -10487,10 +10568,10 @@
    "verified": true
   },
   {
-   "domain": "tchap.numerique.gouv.fr",
-   "url": "https://tchap.numerique.gouv.fr/",
-   "title": "Tchap — Tchap",
-   "description": "Agents publics, vous souhaitez communiquer facilement avec des collaborateurs et partenaires, à distance voire en mobilité ? Utilisez Tchap, la messagerie instantanée sécurisée conçue par l’État.",
+   "domain": "tech.covoiturage.beta.gouv.fr",
+   "url": "https://tech.covoiturage.beta.gouv.fr/",
+   "title": "API RPC - Documentation technique documentation",
+   "description": "Le produit Le Registre de preuve de covoiturage est un service public numérique développé par le Ministère de l&#39;Écologie et l&#39;Agence de la transition écologique (ADEME)....",
    "category": "numerique",
    "group": "gouv",
    "verified": true
@@ -10510,6 +10591,15 @@
    "title": "Télé-carb",
    "description": "",
    "category": "environnement",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "telecertex.dgccrf.finances.gouv.fr",
+   "url": "https://telecertex.dgccrf.finances.gouv.fr/",
+   "title": "TÉLÉCERTEX – Ministère de l’Economie",
+   "description": "",
+   "category": "entreprises",
    "group": "gouv",
    "verified": true
   },
@@ -10537,15 +10627,6 @@
    "title": "TÉLÉFEL – Ministère de l’Economie",
    "description": "",
    "category": "entreprises",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "telepac.agriculture.gouv.fr",
-   "url": "https://www.telepac.agriculture.gouv.fr/telepac/auth/accueil.action",
-   "title": "Telepac - Téléservices des aides de la PAC",
-   "description": "",
-   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -10651,8 +10732,8 @@
   {
    "domain": "themas-dge.lettres-infos.bercy.gouv.fr",
    "url": "https://themas-dge.lettres-infos.bercy.gouv.fr/",
-   "title": "Gestion d'abonnement des Thémas de la DGE : Direction Générale des Entreprises",
-   "description": "",
+   "title": "Inscription aux lettres d’information | Gestion d'abonnement des Thémas de la DGE : Direction Générale des Entreprises",
+   "description": "Inscrivez-vous aux lettres d’information de Gestion d'abonnement des Thémas de la DGE : Direction Générale des Entreprises. Sélectionnez vos abonnements et recevez les dernières actualités par e-mail.",
    "category": "entreprises",
    "group": "gouv",
    "verified": true
@@ -10948,11 +11029,11 @@
   {
    "domain": "val-doise.gouv.fr",
    "url": "https://www.val-doise.gouv.fr/",
-   "title": "Préfecture : Val-Doise",
+   "title": "Les services de l'Etat | Les services de l’État du Val-d’Oise",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "valflux.din.developpement-durable.gouv.fr",
@@ -10969,6 +11050,15 @@
    "title": "Title",
    "description": "",
    "category": "numerique",
+   "group": "gouv",
+   "verified": true
+  },
+  {
+   "domain": "validation.securite-routiere.gouv.fr",
+   "url": "https://validation.securite-routiere.gouv.fr/",
+   "title": "Sécurité Routière - Vivre Ensemble | Accueil",
+   "description": "La Sécurité routière protège les usagers de la route en luttant contre toutes les causes d'accidents.",
+   "category": "transports",
    "group": "gouv",
    "verified": true
   },
@@ -11117,15 +11207,6 @@
    "verified": true
   },
   {
-   "domain": "visio-concours-01.phm.education.gouv.fr",
-   "url": "https://visio-concours-01.phm.education.gouv.fr/",
-   "title": "Jitsi Meet",
-   "description": "Join a WebRTC video conference powered by the Jitsi Videobridge",
-   "category": "education",
-   "group": "gouv",
-   "verified": true
-  },
-  {
    "domain": "visio.justice.gouv.fr",
    "url": "https://visio.justice.gouv.fr/webapp3/",
    "title": "Pexip",
@@ -11149,24 +11230,6 @@
    "title": "Catalogue des visites en ligne des musées",
    "description": "Venez découvrir gratuitement sur vos écrans les chefs-d’œuvre des collections permanentes de plusieurs musées nationaux et musées de France ou revivez certaines de leurs expositions !",
    "category": "culture",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "visiweb.visiby.finances.gouv.fr",
-   "url": "https://visiweb.visiby.finances.gouv.fr/",
-   "title": "Cisco Meeting Server web app",
-   "description": "",
-   "category": "finances",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "vizagreste.agriculture.gouv.fr",
-   "url": "https://vizagreste.agriculture.gouv.fr/",
-   "title": "VizAgreste",
-   "description": "Ce portail présente sous forme de récits graphiques les premiers résultats du recensement agricole 2020.",
-   "category": "environnement",
    "group": "gouv",
    "verified": true
   },
@@ -11221,15 +11284,6 @@
    "title": "VTC Contrôle",
    "description": "Template HTML5 MEDDE",
    "category": "environnement",
-   "group": "gouv",
-   "verified": true
-  },
-  {
-   "domain": "wallet.bas.psc.esante.gouv.fr",
-   "url": "https://wallet.bas.psc.esante.gouv.fr/",
-   "title": "Portail e-CPS",
-   "description": "",
-   "category": "autres",
    "group": "gouv",
    "verified": true
   },
@@ -11335,11 +11389,11 @@
   {
    "domain": "yvelines.gouv.fr",
    "url": "https://www.yvelines.gouv.fr/",
-   "title": "Préfecture : Yvelines",
+   "title": "Les services de l'Etat | Les services de l’État dans les Yvelines",
    "description": "",
    "category": "territoires",
    "group": "gouv",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "zammad.aidantsconnect.incubateur.anct.gouv.fr",
@@ -11444,10 +11498,10 @@
    "domain": "amf-france.org",
    "url": "https://www.amf-france.org/",
    "title": "Autorité des marchés financiers",
-   "description": "",
+   "description": "L'Autorité des marchés financiers (AMF) veille à la protection de l'épargne, à l'information des investisseurs et au bon fonctionnement des marchés financiers",
    "category": "finances",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "anil.org",
@@ -11474,7 +11528,7 @@
    "description": "Sécurité sanitaire de l'alimentation, de l'environnement et du travail.",
    "category": "sante",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "apec.fr",
@@ -11534,19 +11588,19 @@
    "domain": "autoritedelaconcurrence.fr",
    "url": "https://www.autoritedelaconcurrence.fr/",
    "title": "Autorité de la concurrence",
-   "description": "",
+   "description": "L’Autorité de la concurrence est une autorité indépendante chargée de garantir le respect de la concurrence en France et de lutter contre les pratiques anticoncurrentielles.",
    "category": "entreprises",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "banque-france.fr",
    "url": "https://www.banque-france.fr/",
    "title": "Banque de France",
-   "description": "",
+   "description": "Une institution au service des citoyens pour répondre aux enjeux et défis économiques de notre société en France et en Europe.",
    "category": "finances",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "bnf.fr",
@@ -11588,10 +11642,10 @@
    "domain": "caf.fr",
    "url": "https://www.caf.fr/",
    "title": "Caf, Caisses d'allocations familiales",
-   "description": "caf.fr est le site officiel des caisses d'Allocations familiales. Il vous informe sur vos droits et vos démarches. Il vous propose aussi un accompagnement personnalisé adapté à votre situation.",
+   "description": "",
    "category": "sante",
    "group": "public",
-   "verified": true
+   "verified": false
   },
   {
    "domain": "caissedesdepots.fr",
@@ -11633,10 +11687,10 @@
    "domain": "cea.fr",
    "url": "https://www.cea.fr/",
    "title": "CEA",
-   "description": "",
+   "description": "Le CEA est un acteur majeur de la recherche, au service de l'État, de l'économie et des citoyens. Il apporte des solutions concrètes à leurs besoins dans quatre domaines principaux : transition énergétique, transition numérique, technologies pour la médecine du futur, défense et sécurité.",
    "category": "education",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "centrepompidou.fr",
@@ -11771,7 +11825,7 @@
    "description": "",
    "category": "environnement",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "francecompetences.fr",
@@ -11879,7 +11933,7 @@
    "description": "Statistiques et études économiques.",
    "category": "numerique",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "inserm.fr",
@@ -11942,7 +11996,7 @@
    "description": "",
    "category": "sante",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "monuments-nationaux.fr",
@@ -11984,10 +12038,10 @@
    "domain": "onf.fr",
    "url": "https://www.onf.fr/",
    "title": "Office national des forêts",
-   "description": "",
+   "description": "Acteur majeur de la filière forêt-bois, l'ONF est présent en métropole et outre-mer. Au quotidien, l'action des forestiers s'articule autour de trois objectifs indissociables : la production de bois, la protection de l'environnement et l'accueil du public. L'Office réalise également des missions de…",
    "category": "environnement",
    "group": "public",
-   "verified": false
+   "verified": true
   },
   {
    "domain": "onisep.fr",
